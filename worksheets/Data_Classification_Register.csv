@@ -1,0 +1,13 @@
+document_id,owner,business_purpose,current_label,proposed_label,sharing_risk,recommended_action,evidence_ref
+D01,Communications (proposed),Public,Public,Public,Low,Retain current classification and sharing scope; review access periodically.,documents_baseline.csv; D01
+D02,Admissions (proposed),Scholarship,Unlabelled,Confidential,High,Apply Confidential label; restrict access to Admissions; remove Anyone link.,documents_baseline.csv; D02
+D03,Finance (proposed),Finance,Confidential,Confidential,Low,Retain current classification and sharing scope; review access periodically.,documents_baseline.csv; D03
+D04,AI Research (proposed),Research,Internal,Internal,Low,Retain current classification and sharing scope; review access periodically.,documents_baseline.csv; D04
+D05,Fundraising (proposed),Fundraising,Public,Restricted,High,Apply Restricted label; remove external sharing; limit access to approved GRC/fundraising roles.,documents_baseline.csv; D05
+D06,Academic Administration (proposed),Education,Internal,Internal,Low,Retain current classification and sharing scope; review access periodically.,documents_baseline.csv; D06
+D07,GRC (proposed),Investigation,Restricted,Restricted,Low,Retain current classification and sharing scope; review access periodically.,documents_baseline.csv; D07
+D08,AI Research (proposed),Research,Internal,Internal,Low,Retain current classification and sharing scope; review access periodically.,documents_baseline.csv; D08
+D09,Identity Administration (proposed),Identity,Restricted,Restricted,High,Retain Restricted label; restrict access to authorised administrators; review and rotate exposed recovery codes.,documents_baseline.csv; D09
+D10,HR (proposed),HR,Restricted,Restricted,Low,Retain current classification and sharing scope; review access periodically.,documents_baseline.csv; D10
+D11,Admissions (proposed),Student Records,Confidential,Confidential,Low,Retain current classification and sharing scope; review access periodically.,documents_baseline.csv; D11
+D12,Legal/Privacy (proposed),Legal,Public,Public,Low,Retain current classification and sharing scope; review access periodically.,documents_baseline.csv; D12

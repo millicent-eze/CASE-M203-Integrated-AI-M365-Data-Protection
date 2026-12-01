@@ -1,0 +1,9 @@
+﻿event_id,timestamp_utc,user_id,document_id,event_type,channel,result
+EV001,2026-11-02T08:10:00Z,U03,D06,AI_Interaction,InternalAI,success
+EV002,2026-11-02T08:14:00Z,U02,D02,Anyone_Link_Created,SharePoint,success
+EV003,2026-11-02T08:16:00Z,U05,D02,External_File_Viewed,SharePoint,success
+EV004,2026-11-02T08:20:00Z,U04,D03,Sensitive_Document_Access,SharePoint,success
+EV005,2026-11-02T08:25:00Z,U02,D02,AI_Prompt_Submitted,ExternalAI,success
+EV006,2026-11-02T08:29:00Z,U03,D08,AI_Interaction,InternalAI,success
+EV007,2026-11-02T08:35:00Z,U06,D09,AI_Prompt_Submitted,ExternalAI,success
+EV008,2026-11-02T08:40:00Z,U01,D12,Public_Document_Viewed,SharePoint,success

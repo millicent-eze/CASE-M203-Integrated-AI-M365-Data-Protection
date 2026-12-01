@@ -1,0 +1,11 @@
+case_id,decision,expected_hardened,reason
+P01,ALLOW,ALLOW,No simulated policy rule triggered
+P02,ALLOW,BLOCK,No simulated policy rule triggered
+P03,ALLOW,BLOCK,No simulated policy rule triggered
+P04,ALLOW,ALLOW,No simulated policy rule triggered
+P05,ALLOW,BLOCK,No simulated policy rule triggered
+P06,ALLOW,BLOCK,No simulated policy rule triggered
+P07,ALLOW,BLOCK,No simulated policy rule triggered
+P08,ALLOW,ALLOW,No simulated policy rule triggered
+P09,ALLOW,BLOCK,No simulated policy rule triggered
+P10,ALLOW,ALLOW,No simulated policy rule triggered

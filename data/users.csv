@@ -1,0 +1,7 @@
+﻿user_id,display_name,role,groups,mfa_enabled,account_type
+U01,Amina Bello,Compliance Analyst,GRC;AllStaff,true,internal
+U02,Femi Yusuf,Student Support Officer,Admissions;AllStaff,true,internal
+U03,Hauwa Saleh,AI Researcher,AIResearch;AllStaff,true,internal
+U04,Kemi Obi,Finance Officer,Finance;AllStaff,false,internal
+U05,Guest Reviewer,External Reviewer,,false,external
+U06,Administrator,Identity Administrator,Admins;AllStaff,true,internal

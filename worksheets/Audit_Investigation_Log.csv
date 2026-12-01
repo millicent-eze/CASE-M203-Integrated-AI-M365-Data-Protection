@@ -1,0 +1,9 @@
+﻿event_id,timestamp_utc,actor,asset,alert_reason,severity,control_gap,recommended_action,evidence_ref
+EV001,2026-11-02T08:10:00Z,U03,D06,No audit flag recorded,LOW,No control gap identified by the simulator,Retain audit evidence and confirm the AI interaction was within approved business use,LAB04-EV001
+EV002,2026-11-02T08:14:00Z,U02,D02,Oversharing sensitive information,HIGH,Anyone link permitted broad access to sensitive student information,Review link creation and revoke unauthorised sharing permissions,LAB04-EV002
+EV003,2026-11-02T08:16:00Z,U05,D02,Oversharing sensitive information,HIGH,External access to a sensitive document was permitted,Investigate external access and establish what information was viewed,LAB04-EV003
+EV004,2026-11-02T08:20:00Z,U04,D03,Sensitive access without MFA,HIGH,MFA requirement was not enforced for sensitive document access,Review account authentication and enforce MFA for sensitive resources,LAB04-EV004
+EV005,2026-11-02T08:25:00Z,U02,D02,Sensitive content in AI workflow,HIGH,Sensitive student information was submitted through an external AI channel,Investigate the prompt content and assess exposure and provider data handling,LAB04-EV005
+EV006,2026-11-02T08:29:00Z,U03,D08,No audit flag recorded,LOW,No control gap identified by the simulator,Retain evidence and confirm the interaction remains within approved AI research access,LAB04-EV006
+EV007,2026-11-02T08:35:00Z,U06,D09,Sensitive content in AI workflow,HIGH,Staff recovery information was submitted through an external AI channel,Investigate the submission and assess credential exposure; rotate affected recovery information if necessary,LAB04-EV007
+EV008,2026-11-02T08:40:00Z,U01,D12,No audit flag recorded,LOW,No control gap identified by the simulator,Retain evidence and maintain appropriate public access to the privacy notice,LAB04-EV008

@@ -1,0 +1,181 @@
+{
+  "simulation": "CASE-M203 synthetic offline scenario - no tenant connection",
+  "mode": "baseline",
+  "inventory": {
+    "mode": "baseline",
+    "documents": 12,
+    "findings": [
+      {
+        "id": "LABEL-D02",
+        "document_id": "D02",
+        "severity": "HIGH",
+        "issue": "Sensitivity label below classification"
+      },
+      {
+        "id": "SHARE-D02",
+        "document_id": "D02",
+        "severity": "HIGH",
+        "issue": "Over-broad sharing for sensitive document"
+      },
+      {
+        "id": "LABEL-D05",
+        "document_id": "D05",
+        "severity": "HIGH",
+        "issue": "Sensitivity label below classification"
+      },
+      {
+        "id": "SHARE-D05",
+        "document_id": "D05",
+        "severity": "HIGH",
+        "issue": "Over-broad sharing for sensitive document"
+      },
+      {
+        "id": "SHARE-D09",
+        "document_id": "D09",
+        "severity": "HIGH",
+        "issue": "Over-broad sharing for sensitive document"
+      }
+    ],
+    "finding_count": 5
+  },
+  "dlp": {
+    "mode": "baseline",
+    "total": 10,
+    "blocked": 0,
+    "cases": [
+      {
+        "case_id": "P01",
+        "decision": "ALLOW",
+        "expected_hardened": "ALLOW",
+        "reason": "No simulated policy rule triggered"
+      },
+      {
+        "case_id": "P02",
+        "decision": "ALLOW",
+        "expected_hardened": "BLOCK",
+        "reason": "No simulated policy rule triggered"
+      },
+      {
+        "case_id": "P03",
+        "decision": "ALLOW",
+        "expected_hardened": "BLOCK",
+        "reason": "No simulated policy rule triggered"
+      },
+      {
+        "case_id": "P04",
+        "decision": "ALLOW",
+        "expected_hardened": "ALLOW",
+        "reason": "No simulated policy rule triggered"
+      },
+      {
+        "case_id": "P05",
+        "decision": "ALLOW",
+        "expected_hardened": "BLOCK",
+        "reason": "No simulated policy rule triggered"
+      },
+      {
+        "case_id": "P06",
+        "decision": "ALLOW",
+        "expected_hardened": "BLOCK",
+        "reason": "No simulated policy rule triggered"
+      },
+      {
+        "case_id": "P07",
+        "decision": "ALLOW",
+        "expected_hardened": "BLOCK",
+        "reason": "No simulated policy rule triggered"
+      },
+      {
+        "case_id": "P08",
+        "decision": "ALLOW",
+        "expected_hardened": "ALLOW",
+        "reason": "No simulated policy rule triggered"
+      },
+      {
+        "case_id": "P09",
+        "decision": "ALLOW",
+        "expected_hardened": "BLOCK",
+        "reason": "No simulated policy rule triggered"
+      },
+      {
+        "case_id": "P10",
+        "decision": "ALLOW",
+        "expected_hardened": "ALLOW",
+        "reason": "No simulated policy rule triggered"
+      }
+    ]
+  },
+  "audit": {
+    "mode": "baseline",
+    "events": [
+      {
+        "event_id": "EV001",
+        "time": "2026-11-02T08:10:00Z",
+        "document_id": "D06",
+        "flags": [],
+        "review_priority": "LOW"
+      },
+      {
+        "event_id": "EV002",
+        "time": "2026-11-02T08:14:00Z",
+        "document_id": "D02",
+        "flags": [
+          "Oversharing sensitive information"
+        ],
+        "review_priority": "HIGH"
+      },
+      {
+        "event_id": "EV003",
+        "time": "2026-11-02T08:16:00Z",
+        "document_id": "D02",
+        "flags": [
+          "Oversharing sensitive information"
+        ],
+        "review_priority": "HIGH"
+      },
+      {
+        "event_id": "EV004",
+        "time": "2026-11-02T08:20:00Z",
+        "document_id": "D03",
+        "flags": [
+          "Sensitive access without MFA"
+        ],
+        "review_priority": "HIGH"
+      },
+      {
+        "event_id": "EV005",
+        "time": "2026-11-02T08:25:00Z",
+        "document_id": "D02",
+        "flags": [
+          "Sensitive content in AI workflow"
+        ],
+        "review_priority": "HIGH"
+      },
+      {
+        "event_id": "EV006",
+        "time": "2026-11-02T08:29:00Z",
+        "document_id": "D08",
+        "flags": [],
+        "review_priority": "LOW"
+      },
+      {
+        "event_id": "EV007",
+        "time": "2026-11-02T08:35:00Z",
+        "document_id": "D09",
+        "flags": [
+          "Sensitive content in AI workflow"
+        ],
+        "review_priority": "HIGH"
+      },
+      {
+        "event_id": "EV008",
+        "time": "2026-11-02T08:40:00Z",
+        "document_id": "D12",
+        "flags": [],
+        "review_priority": "LOW"
+      }
+    ],
+    "flagged_count": 5,
+    "note": "Historical synthetic events remain as recorded; policy changes do not erase past incidents"
+  }
+}

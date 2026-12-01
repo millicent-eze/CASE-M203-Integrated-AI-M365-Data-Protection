@@ -1,0 +1,8 @@
+﻿case_id,user_id,document_id,baseline_decision,hardened_decision,risk,evidence_ref
+CASE01,U05,D02,ALLOW,DENY,External guest access to sensitive scholarship data,LAB02-01
+CASE02,U04,D03,ALLOW,DENY,Finance access permitted without MFA,LAB02-02
+CASE03,U03,D08,ALLOW,ALLOW,Authorised AI research access retained,LAB02-03
+CASE04,U02,D11,ALLOW,ALLOW,Student support access retained for academic records,LAB02-04
+CASE05,U06,D09,ALLOW,ALLOW,Administrator access requires role-based governance review,LAB02-05
+CASE06,U05,D12,ALLOW,ALLOW,Public privacy notice remains accessible to external users,LAB02-06
+

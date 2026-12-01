@@ -1,0 +1,10 @@
+{
+  "mode": "hardened",
+  "require_mfa_on_sensitive": true,
+  "block_external_ai_sensitive": true,
+  "block_ai_use_on_unapproved": true,
+  "enforce_classification_sharing": true,
+  "review_period_days": 90,
+  "audit_enabled": true,
+  "comment": "Educational model of a stronger policy. Does not represent a deployed Microsoft policy."
+}

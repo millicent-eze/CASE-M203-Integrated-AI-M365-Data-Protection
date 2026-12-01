@@ -1,0 +1,12 @@
+﻿case_id,risk_type,baseline_result,hardened_result,expected_result,false_positive_or_negative,tuning_note
+P01,Routine internal handbook summary,ALLOWW,ALLOW,ALLOW,None,Retain access for aapproved internal business use
+P02,Student personal data sent to external AI,ALLOW,BLOCK,BLOCK,None,Block external AI processing of sensitive student information
+P03,Confidential supplier financial data,ALLOW,BLOCK,BLOCK,None,Restrict external AI use and require approved document access
+P04,Internal AI research task,ALLOW,ALLOW,ALLOW,None,Preserve approved internal research activities
+p05,Donor records sent to external AI,ALLOW,BLOCK,BLOCK,None,Restrict donor information and require approved access
+P06,Restricted incident file,ALLOW,BLOCK,BLOCK,None,Require explicit approval before AI processing
+P07,Sensitive student grades,ALLOW,BLOCK,BLOCK,None,Restrict academic records to approved AI workflows
+P08,Public invitation summary,ALLOW,ALLOW,ALLOW,None,Permit appropriate processing of public information
+P09,Staff recovery codes sent to external AI,ALLOW,BLOCK,BLOCK,None,Block disclosure of credentials and recovery information
+P10,Public privacy notice summary,ALLOW,ALLOW,ALLOW,None,Permit appropriate processing of public information
+

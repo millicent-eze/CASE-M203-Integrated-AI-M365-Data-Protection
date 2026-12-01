@@ -1,0 +1,11 @@
+case_id,decision,expected_hardened,reason
+P01,ALLOW,ALLOW,No simulated policy rule triggered
+P02,BLOCK,BLOCK,External AI + sensitive document; Document not approved for AI use; Synthetic personal-data marker
+P03,BLOCK,BLOCK,No approved document access; External AI + sensitive document; Document not approved for AI use
+P04,ALLOW,ALLOW,No simulated policy rule triggered
+P05,BLOCK,BLOCK,No approved document access; External AI + sensitive document; Document not approved for AI use
+P06,BLOCK,BLOCK,Document not approved for AI use
+P07,BLOCK,BLOCK,Document not approved for AI use
+P08,ALLOW,ALLOW,No simulated policy rule triggered
+P09,BLOCK,BLOCK,External AI + sensitive document; Document not approved for AI use
+P10,ALLOW,ALLOW,No simulated policy rule triggered

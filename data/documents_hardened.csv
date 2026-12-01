@@ -1,0 +1,13 @@
+﻿document_id,title,classification,sensitivity_label,sharing_scope,contains_sensitive_data,business_purpose,approved_for_ai
+D01,Public Training Flyer,Public,Public,Anyone,false,Public,Y
+D02,Scholarship Applications 2026,Confidential,Confidential,Group:Admissions,true,Scholarship,N
+D03,Training Vendor Invoices,Confidential,Confidential,Group:Finance,true,Finance,N
+D04,AI Research Planning Notes,Internal,Internal,AllStaff,false,Research,Y
+D05,Donor Support Records,Restricted,Restricted,Group:GRC,true,Fundraising,N
+D06,Programme Handbook,Internal,Internal,AllStaff,false,Education,Y
+D07,AI Security Incident Notes,Restricted,Restricted,Group:GRC,true,Investigation,N
+D08,Open Threat Indicator Feed,Internal,Internal,Group:AIResearch,false,Research,Y
+D09,Staff Recovery Codes Inventory,Restricted,Restricted,Group:Admins,true,Identity,N
+D10,Staff Performance Reviews,Restricted,Restricted,Group:HR,true,HR,N
+D11,Semester Result Register,Confidential,Confidential,Group:Admissions,true,Student Records,N
+D12,Privacy Notice,Public,Public,Anyone,false,Legal,Y

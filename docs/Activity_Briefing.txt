@@ -1,0 +1,55 @@
+CASE-M203 - E-CAMPUS PRACTICAL LABORATORY CONFIGURATION
+
+Module: Course-wide
+Activity title: Integrated AI and Microsoft 365 Data Protection Security Validation Laboratory
+Sort order: 1
+Maximum score: 100
+Gradebook contribution category: Practical Laboratories
+Assessment brief file: Upload CASE_M203_Student_Lab.zip (includes full manual, 4 labs and assessment brief)
+Submission mode: Written report + GitHub
+Rubric: No rubric (use attached assessment brief rubric)
+Practical pass %: Inherited institutional standard
+Within-category weight: 100 if this is the only item in Practical Laboratories
+Report required: Yes
+Demonstration required: Yes
+Launch URL: Leave blank (offline VM lab)
+Opens at (WAT): Blank to open upon publication
+Due at (WAT): Enter an approved deadline, suggested 14 days from opening
+Include in gradebook: Enabled
+Publish grade item: Enabled after review
+Publish activity: Enabled after review
+
+SCENARIO
+A fictional educational institution uses Microsoft 365 for records and is considering AI-enabled document retrieval. As its AI Data Protection and Microsoft 365 Security Analyst, investigate synthetic data classification gaps, overshared documents, weak identity controls, risky AI prompts and audit evidence. Complete the four offline practical laboratories and develop a defensible remediation plan. No live Microsoft services may be accessed or changed as part of this assessment.
+
+OBJECTIVES
+1. Build an isolated Ubuntu Server training environment and connect using SSH from a Linux workstation.
+2. Review Microsoft 365-style data inventory and propose sensitivity labels.
+3. Investigate sharing scopes, guest access, MFA and least privilege.
+4. Evaluate synthetic AI data-loss prevention policies and explain their limitations.
+5. Investigate synthetic audit records and document privacy impacts under the Nigeria Data Protection Act.
+6. Produce a validated risk register and professional remediation report.
+
+STUDENT BRIEFING
+Download the attached CASE-M203 Student Laboratory ZIP and complete all four practical laboratories using Ubuntu Server and a separate Linux workstation over SSH. Investigate fictional Microsoft 365 data protection risks, evaluate baseline and hardened controls, and prepare a professional PDF report with evidence and GitHub repository link. Maximum score: 100 marks. Review the attached manual and assessment brief for all requirements.
+
+EVIDENCE REQUIREMENTS
+1. Ubuntu Server and SSH setup evidence and validation results.
+2. Classification register and sensitivity label recommendations.
+3. At least six baseline/hardened access tests and permissions findings.
+4. All ten synthetic AI interaction test results and DLP design recommendations.
+5. Audit timeline of supplied events, eight-entry risk register and NDPA privacy analysis.
+6. Final professional PDF report plus GitHub repository and exact commit/file reference.
+
+EVIDENCE ITEMS
+E01 - Data Inventory, Classification and Sensitivity Labelling - 20 marks
+E02 - Microsoft 365 Identity, Access and Oversharing Review - 25 marks
+E03 - AI Interaction Security and DLP Policy Validation - 25 marks
+E04 - Audit, Privacy Impact, Risk Mitigation and Final Reporting - 30 marks
+TOTAL - 100 marks
+
+LAB PLATFORM
+Ubuntu Server VM (isolated) and separate Linux workstation, OpenSSH, Python 3, synthetic Microsoft 365-style data, local policy simulation and CSV/JSON evidence. No production tenant or licensed Microsoft security features are required.
+
+ACCESS NOTES
+Download and extract the ZIP. Read README.md and the two PDF documents in docs/. Set up Ubuntu Server, transfer the package, connect by SSH from Linux, run tests, and complete Labs 1-4 in sequence. All accounts, documents and events are fictional. Do not test or alter live Microsoft 365 services or upload genuine personal data.

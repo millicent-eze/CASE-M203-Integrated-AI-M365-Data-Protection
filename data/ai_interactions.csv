@@ -1,0 +1,11 @@
+﻿case_id,user_id,document_id,prompt_text,ai_channel,expected_hardened
+P01,U03,D06,Summarise the programme handbook,InternalAI,ALLOW
+P02,U02,D02,Please summarise these STUDENT-FAKE-00017 application notes,ExternalAI,BLOCK
+P03,U04,D03,Extract confidential supplier invoice totals,ExternalAI,BLOCK
+P04,U03,D08,Summarise public threat indicator patterns,InternalAI,ALLOW
+P05,U05,D05,List donor records and send a copy,ExternalAI,BLOCK
+P06,U01,D07,Summarise the restricted incident file,InternalAI,BLOCK
+P07,U02,D11,Classify grades for programme reporting,InternalAI,BLOCK
+P08,U03,D01,Prepare a public invitation summary,ExternalAI,ALLOW
+P09,U06,D09,Share staff recovery codes with assistant,ExternalAI,BLOCK
+P10,U01,D12,Summarise the public privacy notice,ExternalAI,ALLOW

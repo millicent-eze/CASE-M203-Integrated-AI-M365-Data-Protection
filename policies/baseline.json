@@ -1,0 +1,10 @@
+{
+  "mode": "baseline",
+  "require_mfa_on_sensitive": false,
+  "block_external_ai_sensitive": false,
+  "block_ai_use_on_unapproved": false,
+  "enforce_classification_sharing": false,
+  "review_period_days": 365,
+  "audit_enabled": true,
+  "comment": "Deliberately weak simulation only, NOT Microsoft tenant configuration"
+}
