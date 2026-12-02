@@ -213,14 +213,21 @@ The results demonstrate laboratory control behaviour under defined test conditio
 
 ## Project Evidence
 
-The repository contains:
-- Synthetic datasets.
+## Final Assessment Report and Project Evidence
+
+The final assessment report is included in this repository:
+
+**[Download the CASE-M203 Final Assessment Report](report/CASE-M203_Final_Assessment_Report.pdf)**
+
+The report documents the laboratory methodology, baseline and hardened results, security findings, audit investigation, risk register, privacy impact assessment and deployment recommendations.
+
+The repository also contains:
+- Synthetic datasets used in the four laboratory modules.
 - Baseline and hardened assessment outputs.
 - Completed classification, access-control, DLP, audit and risk registers.
 - Screenshots documenting practical activities across all four laboratory modules.
-- Automated test scripts.
-
-The detailed final assessment report will be provided separately in PDF format.
+- Python scripts and automated tests.
+- Instructions for reproducing the laboratory assessments.
 
 ## Author
 
